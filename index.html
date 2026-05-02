@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>오늘의 원소 예언 | 나의 운세</title>
+    <meta name="description" content="이름과 생일, 그리고 당신의 원소를 통해 오늘의 운세를 확인하세요.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="glass-card">
+            <!-- Step 1: Identity -->
+            <div id="step-1" class="section active">
+                <h1>원소의 예언</h1>
+                <p class="subtitle">당신의 정보를 입력하고 오늘의 운명을 확인하세요.</p>
+                
+                <div class="form-group">
+                    <label for="user-name">이름</label>
+                    <input type="text" id="user-name" placeholder="이름을 입력해 주세요" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="user-birth">생년월일</label>
+                    <input type="date" id="user-birth" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>성별</label>
+                    <div class="gender-toggle" id="gender-selection">
+                        <button type="button" class="gender-btn" data-gender="male">남성</button>
+                        <button type="button" class="gender-btn" data-gender="female">여성</button>
+                    </div>
+                </div>
+                
+                <button id="next-to-elements" class="primary-btn">다음으로</button>
+            </div>
+
+            <!-- Step 2: Element Selection -->
+            <div id="step-2" class="section">
+                <h1>원소 선택</h1>
+                <p class="subtitle">끌리는 원소 하나를 선택해 주세요.</p>
+                
+                <div class="element-grid">
+                    <div class="element-card fire" data-element="fire">
+                        <span class="element-icon">🔥</span>
+                        <span class="element-name">불 (Fire)</span>
+                    </div>
+                    <div class="element-card water" data-element="water">
+                        <span class="element-icon">💧</span>
+                        <span class="element-name">물 (Water)</span>
+                    </div>
+                    <div class="element-card wood" data-element="wood">
+                        <span class="element-icon">🌿</span>
+                        <span class="element-name">나무 (Wood)</span>
+                    </div>
+                    <div class="element-card earth" data-element="earth">
+                        <span class="element-icon">⛰️</span>
+                        <span class="element-name">땅 (Earth)</span>
+                    </div>
+                    <div class="element-card wind" data-element="wind">
+                        <span class="element-icon">💨</span>
+                        <span class="element-name">바람 (Wind)</span>
+                    </div>
+                </div>
+                
+                <button id="back-to-identity" class="primary-btn share-btn">이전으로</button>
+            </div>
+
+            <!-- Step 3: Result -->
+            <div id="step-3" class="section">
+                <div class="result-content">
+                    <div class="result-header">
+                        <div class="user-tag" id="result-user-info">홍길동 | 1990.01.01 | 남성</div>
+                        <h1 id="result-element-title">불의 기운</h1>
+                    </div>
+                    
+                    <p class="fortune-text" id="fortune-output">
+                        오늘은 뜨거운 열정이 당신을 감싸는 날입니다. 새로운 도전을 두려워하지 마세요. 당신의 앞길에 빛나는 성취가 기다리고 있습니다.
+                    </p>
+                    
+                    <div class="luck-indicators">
+                        <div class="luck-item">
+                            <span class="luck-label">행운의 숫자</span>
+                            <span class="luck-value" id="lucky-number">7</span>
+                        </div>
+                        <div class="luck-item">
+                            <span class="luck-label">행운의 색상</span>
+                            <span class="luck-value" id="lucky-color">진홍색</span>
+                        </div>
+                    </div>
+                    
+                    <button id="restart-btn" class="primary-btn">다시 확인하기</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
